@@ -1,0 +1,10 @@
+# AI-Powered Python Profiler Requirements
+# Note: This profiler uses mostly Python standard library
+# Optional dependencies for enhanced functionality
+
+# For memory profiling (optional but recommended)
+psutil>=5.8.0
+
+# For advanced AI integration (optional)
+# openai>=1.0.0
+# anthropic>=0.3.0
